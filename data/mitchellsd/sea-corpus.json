@@ -9,16 +9,16 @@
   },
   "stats": {
     "meetings": 48,
-    "documents": 1277,
-    "minutesDocuments": 46,
+    "documents": 1278,
+    "minutesDocuments": 47,
     "attachmentDocuments": 1231,
-    "textDocuments": 1077,
+    "textDocuments": 1078,
     "visualRequired": 200,
     "readFailed": 0,
-    "minutesTextExtracted": 46,
+    "minutesTextExtracted": 47,
     "minutesVisualRequired": 0,
     "minutesReadFailed": 0,
-    "minutesBinaryFallback": 3,
+    "minutesBinaryFallback": 4,
     "years": {
       "2023": {
         "meetings": 12,
@@ -58,15 +58,15 @@
       },
       "2026": {
         "meetings": 12,
-        "documents": 329,
-        "textDocuments": 296,
+        "documents": 330,
+        "textDocuments": 297,
         "visualRequired": 33,
         "readFailed": 0,
-        "minutesPublished": 10,
-        "minutesTextExtracted": 10,
+        "minutesPublished": 11,
+        "minutesTextExtracted": 11,
         "minutesVisualRequired": 0,
         "minutesReadFailed": 0,
-        "minutesBinaryFallback": 3
+        "minutesBinaryFallback": 4
       }
     }
   },
@@ -1044,16 +1044,17 @@
       "name": "Sports & Events Authority Advisory Committee",
       "categoryId": 42,
       "categoryName": "Sports & Events Authority Advisory Committee",
-      "minutesFileId": null,
+      "minutesFileId": 5459,
       "publishedFileIds": [
         5453,
-        5454
+        5454,
+        5459
       ],
       "agendaItemCount": 16,
       "attachmentCount": 22,
       "agendaStatus": "available",
-      "minutesStatus": "not_published",
-      "minutesReadMethod": null,
+      "minutesStatus": "text_extracted",
+      "minutesReadMethod": "meeting_pdf",
       "agendaError": null,
       "minutesError": null
     },
@@ -31241,6 +31242,31 @@
       "sha256": "9247d889cf40e67f9ee949a7f1ad8e1e15e2dd26f93610142891b2ddfb7f0248",
       "text": "Sioux Area Rodeo 2026\n2026 Actual\nTOTAL EXPENSES\nGrounds Fee - HSI \t$3,000.00\nBuckles and Awards \t$11,472.83\nEMT \t$2,312.50\nJudges \t$2,000.00\nRummage Concession Expense \t$150.00\nMisc Expenses \t$404.75\nBulls \t$5,310.00\nHorses (includes pick up) \t$2,500.00\nBull fighters \t$1,200.00\nSteers/Calves/Goats \t$10,371.00\nOffice/Friend of Sioux Area Rodeo \t$224.74\nInsurance \t$600.00\nPorta Pots \t$625.20\nGarbage \t$0.00\nHotels \t$207.29\nSenior Scholarships \t$2,000.00\nSD 4H Rodeo \t$1,000.00\nSecurity \t$0.00\nArena Director \t$500.00\nAmbassdor Program Sashes and Misc. \t$563.54\nQueen Clinic \t$0.00\nEntry Fee Reimbursment - After Deposit \t$55.00\n$44,496.85\nTOTAL INCOME\nSponsors \t$9,870.00\nFundraising \t$1,818.00\nEntry Fees \t$33,260.00\nTOTAL INCOME \t$44,948.00\nProfit \t$451.15\n\n--- PAGE 1 OF 1 ---",
       "error": null
+    },
+    {
+      "id": "1566:meeting-file:5459",
+      "kind": "minutes",
+      "tenant": "mitchellsd",
+      "body": "Sports & Events Authority Advisory Committee",
+      "meetingDate": "2026-11-10T14:00:00Z",
+      "meetingName": "Sports & Events Authority Advisory Committee",
+      "eventId": 1566,
+      "agendaId": 1533,
+      "fileId": 5459,
+      "attachmentId": null,
+      "agendaItemId": null,
+      "agendaItemName": null,
+      "fileName": "November 10, 2026, SEA Advisory Committee Meeting Minutes",
+      "sourceType": "Minutes",
+      "sourcePath": "/v1/Meetings/GetMeetingFileStream(fileId=5459,plainText=false)",
+      "readMethod": "meeting_pdf",
+      "status": "text_extracted",
+      "pageCount": 5,
+      "characters": 7791,
+      "sha256": "bd0f73bd0cd71946368a773b0b12357bd6b60f70429386af31b71d767fabc207",
+      "text": "Sports & Events Authority Advisory Committee\n612 N. Main, City Hall - Council Chambers\nNovember 10, 2026\n1. Call to Order\nMeeting called to order by: Kevin McCardle at 2:00 PM\nSEA Advisory Committee members present: Kevin McCardle, Jill Larson, Kevin Nelson,\nJason Christensen, Dave Sietsema, LaRee Rumbolz, Emily Liedtke, Dave Helleloid, Tim Smith,\nJim Johnston\nSEA Advisory Committee members absent: Mayor Hanson, Cory Aadland, Scott Morgan\nOthers present: Aaron Hieb, Stephanie Ellwein, Keelie Konfrst\n2. Presentation of Funding Applications\nSEA Grant Application presentations by applicants.\nThe SEA Advisory Committee reviewed applications for grant funding.\nThe following applications were presented and considered:\nA. Hoop City Classic 2026\nBrad Bartscher spoke on behalf of and presented the Hoop City Classic 2026 Grant Application,\nwhich is requesting $20,000.\n• Brad shared that this will be the 16th annual with the youth tournament kicking the\nclassic off on Sunday, December 27, at DWU, followed by the high school games on\nMonday, December 28–Thursday, December 31, 2026, at The World's Only Corn\nPalace. They expect approximately 40–50 teams for the youth tournament. The classic\nwill consist of 26 games in 4 days; 8 games on Monday, 7 games on Tuesday, 4 games\non Wednesday, and 7 games on Thursday. He estimates that 15 teams will be staying\nmultiple nights in Mitchell during the classic. The grant request will go towards team\ntravel expenses, meals, lodging, and marketing the event.\n\n--- PAGE 1 OF 5 ---\n\n\nB. Midwest Miracles Classic\nBrodee Sherman spoke on behalf of and presented the Midwest Miracles Classic Grant\nApplication, which is requesting $5,000.\n• Brodee shared that the Midwest Miracles Classic was started by his brother Kobee.\nKobee's dream was to host a basketball classic in the Corn Palace. This will be the third\nyear of the Midwest Miracles Classic and the second year that The World's Only Corn\nPalace and Mitchell, SD will be hosting. The games will start Friday evening, January 1,\n2027, and run through Saturday, January 2, 2027, at The World's Only Corn Palace.\nThere are a total of 24 boys/girls teams with MHS girls taking part in the prime-time\ngame on Friday evening. Brodee shared that 20 staff members and approximately 3–4\nteams will stay overnight in Mitchell for at least 1 night. The grant request will go towards\nthe hospitality room for workers, paying referees and the scorers table, and marketing\nthe event.\nC. Dakota Oyate Challenge Basketball\nSilas Blaine spoke via conference phone on behalf of and presented the Dakota Oyate\nChallenge Basketball Grant Application, which is requesting $10,000.\n• Silas shared that this will be the 37th annual boys' and 32nd annual girls' Dakota Oyate\nChallenge taking place on January 28–30, 2027, at The World's Only Corn Palace. The\nbasketball will include 8 girls and 8 boys teams playing bracket play starting at 8 AM\neach morning. The event will also include Hand Games on Thursday and Friday, along\nwith archery on Saturday up in the Armory. Awards are purchased locally from Sun Gold\nSports. The grant request will go towards hotel rooms for officials and tournament\ncoordinators as well as other expenses associated with the event.\n3. Approval of Minutes\nMotion: Motion was made by Jason Christensen to approve the previous meeting minutes as\npresented, and seconded by Dave Helleloid. All members voted 'Aye' and the motion passed.\n4. Financial Report\nAaron Hieb reviewed the financial report as of October 30, 2026.\nCurrent expenses and award checks that have been written for 2026 are $144,700.00.\nCurrent Available Budgeted Balance of $44,490.00.\nCollections in August 2026 for (July 2026 records) are $34,744.00 with all collected.\nCollections in September 2026 for (August 2026 records) are $34,324.00 with all collected.\n\n--- PAGE 2 OF 5 ---\n\n\nCollections in October 2026 for (September 2026 records) are $34,364.00 with all collected.\nThe YTD collections for 2026 are $254,485.00, which equates to 127,243 total room nights\nsold.\nYTD comparisons of room nights sold were: down 4.4% (5,547 room nights) from 2025, down\n3.8% (4,825 room nights) from 2024, down 0.9% (1,108 room nights) from 2023, down 4.5%\nfrom 2022, down 2.0% from 2021, and up 20.9% from 2020.\nMotion: Motion was made by Tim Smith to approve the financial report as presented, and\nseconded by Jim Johnston. All members voted 'Aye' and the motion passed.\n5. Evaluation Forms/Financials/Surveys\nAaron Hieb reviewed the following Evaluation Form(s) w/Financial(s) with the SEA Committee:\nA. Evaluation Form(s) w/Financial(s)\nMemorial Weekend in Mitchell (May 23, 2026)\n• The event was Above (4) expectations. The Overall Impact: SEA funding helps the\nevent bring the community together, encourage downtown economic activity, and\nestablish funds to start the Hometown Hero Banner Program. The total spectators were\n4,000. The total BBQ Rib Teams were 10 teams. The estimated number of total hotel\nroom nights was approximately 3. Next year's event is May 29, 2027. The funds\nawarded $1,500 were used to support the BBQ rib contest & prizes. The Net Profit of\n$5,714.89 directly supports the Hometown Hero Program & MMS&B continued efforts\nfor downtown Mitchell.\nSDGA Mid-Am Championship (June 6-7, 2026)\n• The event was Above (4) expectations. The total spectators were 50. The total\nparticipants/golfers were 81. The estimated number of total hotel room nights was\napproximately 90. Next year's event in Sioux Falls. The funds awarded $800 were used\ntowards the hospitality to players and volunteers for 2 days of competition. There was a\nNet Loss of $559.04 based on the awarded amount of $800.\nArts in the Park (July 24–26, 2026)\n• The event Met (3) expectations. Great foot traffic, good number of vendors. The total\nspectators were 8,000+. The total participants/vendors were 180. The estimated number\nof total hotel room nights was approximately 203. Next year's event is July 23–25, 2027\nat Hitchcock Park. The funds awarded $2,500 were used to help offset the costs for\nbouncy house, advertising, City and Park fees, and insurance. The Net Profit of\n$1,625.69 goes towards helping fund the upfront costs for the 2027 event.\n\n--- PAGE 3 OF 5 ---\n\n\n6. Other Items\nAaron Hieb shared the following information with the committee.\nA. Upcoming SEA Events\n• Dakota Riptide Winter Meet (December 4–6, 2026)\no Mitchell Indoor Aquatic Center\nComplete list of events – MITCHELL CHAMBER EVENTS CALENDAR & Mitchell SD Events\nFacebook\n7. Executive Session in accordance with SDCL 9-34-19: Discussion of confidential trade\nsecrets, commercial, or financial information.\nMotion: Dave Helleloid made a motion to go into Executive Session at 2:26 PM, and was\nseconded by Kevin Nelson. All members voted 'Aye' and the motion passed.\n8. Approval of Funding Applications\nHoop City Classic 2026\nDate: December 27-31, 2026; Contact: Brad Bartscher; Grant Request: $20,000\n• Motion: Motion was made by Tim Smith to award $12,500, and seconded by LaRee\nRumbolz. All members voted 'Aye' and the motion passed.\nMidwest Miracles Classic\nDate: January 1–2, 2027; Contact: Brodee Sherman; Grant Request: $5,000\n• Motion: Motion was made by Jason Christensen to award $5,000, and seconded by\nKevin Nelson. All members voted 'Aye' and the motion passed.\nDakota Oyate Challenge Basketball\nDate: January 28-30, 2027; Contact: Silas Blaine; Grant Request: $10,000\n• Motion: Motion was made by LaRee Rumbolz to award $7,000, and seconded by Tim\nSmith. All members voted 'Aye' and the motion passed.\n\n--- PAGE 4 OF 5 ---\n\n\n9. Next Meeting Date\nKevin McCardle shared the next meeting date of Tuesday, December 8, 2026, at 2 PM — City\nHall, Council Chambers.\n10. Adjournment\nMeeting adjourned by: Kevin McCardle at 2:53 PM\n\n--- PAGE 5 OF 5 ---",
+      "error": null,
+      "plainTextError": null
     },
     {
       "id": "1566:attachment:11646",
